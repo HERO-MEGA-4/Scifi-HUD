@@ -1,0 +1,8 @@
+{
+  "name": "SCI-FI HUD",
+  "description": "A Sci-Fi Augmented Reality HUD featuring real-time object detection, face tracking, and AI-powered scene analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
